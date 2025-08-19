@@ -1,0 +1,13 @@
+step 1 : Start with data collection, preprocessing, and exploratory analysis.
+
+step 2 : Build simple gen AI models for one application (e.g., sentiment extraction).
+
+step 3 : Implement classic DL price prediction—then enhance with gen AI features.
+
+step 4 : Integrate models and logic in strategy scripts.
+
+step 5 : Add simulation and backtesting modules.
+
+step 6 : Expand to live/paper trading and a UI dashboard.
+
+step 7 : Document everything and reflect on improvements and challenges.
